@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-11-30",
+    "acquirer": "Targa Resources",
+    "target": "Kinetik Holdings",
+    "value": 13.3,
+    "sector": "Midstream Energy",
+    "status": "agreed",
+    "slug": "targa-resources-kinetik-holdings-13-billion-acquisition"
+  },
+  {
     "date": "2026-11-27",
     "acquirer": "Altria Group",
     "target": "Imperial Brands",
