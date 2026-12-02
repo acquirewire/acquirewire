@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-02",
+    "acquirer": "Transocean",
+    "target": "Valaris",
+    "value": 16.5,
+    "sector": "Offshore Drilling",
+    "status": "closed",
+    "slug": "transocean-valaris-16-billion-offshore-drilling-merger-closed"
+  },
+  {
     "date": "2026-11-30",
     "acquirer": "Targa Resources",
     "target": "Kinetik Holdings",
