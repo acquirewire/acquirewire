@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-03",
+    "acquirer": "Cintas",
+    "target": "UniFirst",
+    "value": 5.5,
+    "sector": "Uniform & Workwear Services",
+    "status": "agreed",
+    "slug": "ftc-states-sue-block-cintas-unifirst-5-5-billion"
+  },
+  {
     "date": "2026-12-02",
     "acquirer": "Transocean",
     "target": "Valaris",
