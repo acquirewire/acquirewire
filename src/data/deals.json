@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-04",
+    "acquirer": "Tesla",
+    "target": "SpaceX",
+    "value": null,
+    "sector": "Aerospace & Technology",
+    "status": "rumoured",
+    "slug": "tesla-spacex-merger-christmas-deadline-shareholders-dark"
+  },
+  {
     "date": "2026-12-03",
     "acquirer": "Cintas",
     "target": "UniFirst",
