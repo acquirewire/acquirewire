@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-07",
+    "acquirer": "Aquarian Holdings",
+    "target": "Brighthouse Financial",
+    "value": null,
+    "sector": "Insurance",
+    "status": "rumoured",
+    "slug": "brighthouse-financial-terminates-aquarian-merger-agreement"
+  },
+  {
     "date": "2026-12-04",
     "acquirer": "Tesla",
     "target": "SpaceX",
