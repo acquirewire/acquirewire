@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-08",
+    "acquirer": "Verizon",
+    "target": "Fidium",
+    "value": 6.5,
+    "sector": "Telecoms / Fiber Broadband",
+    "status": "agreed",
+    "slug": "verizon-fidium-fiber-6-5-billion-acquisition"
+  },
+  {
     "date": "2026-12-07",
     "acquirer": "Aquarian Holdings",
     "target": "Brighthouse Financial",
