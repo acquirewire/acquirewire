@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-09",
+    "acquirer": "Undisclosed",
+    "target": "Melrose Industries",
+    "value": 11.2,
+    "sector": "Aerospace & Automotive Engineering",
+    "status": "rumoured",
+    "slug": "melrose-industries-8-8-billion-takeover-bid"
+  },
+  {
     "date": "2026-12-08",
     "acquirer": "Verizon",
     "target": "Fidium",
