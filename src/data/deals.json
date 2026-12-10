@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-10",
+    "acquirer": "Alimentation Couche-Tard",
+    "target": "Żabka Group",
+    "value": 8.6,
+    "sector": "Convenience Retail",
+    "status": "closed",
+    "slug": "couche-tard-completes-8-6-billion-zabka-acquisition"
+  },
+  {
     "date": "2026-12-09",
     "acquirer": "Undisclosed",
     "target": "Melrose Industries",
