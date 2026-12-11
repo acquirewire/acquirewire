@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-11",
+    "acquirer": "Altria / Japan Tobacco International",
+    "target": "Imperial Brands",
+    "value": null,
+    "sector": "Tobacco",
+    "status": "rumoured",
+    "slug": "altria-japan-tobacco-imperial-brands-takeover-bid"
+  },
+  {
     "date": "2026-12-10",
     "acquirer": "Alimentation Couche-Tard",
     "target": "Żabka Group",
