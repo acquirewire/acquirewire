@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-15",
+    "acquirer": "Nexstar Media Group",
+    "target": "Tegna",
+    "value": 6.2,
+    "sector": "Broadcasting",
+    "status": "agreed",
+    "slug": "nexstar-tegna-merger-freeze-appeals-court"
+  },
+  {
     "date": "2026-12-11",
     "acquirer": "Altria / Japan Tobacco International",
     "target": "Imperial Brands",
