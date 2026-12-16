@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-16",
+    "acquirer": "Altria / Japan Tobacco",
+    "target": "Imperial Brands",
+    "value": null,
+    "sector": "Tobacco",
+    "status": "rumoured",
+    "slug": "imperial-brands-rejects-altria-japan-tobacco-bid"
+  },
+  {
     "date": "2026-12-15",
     "acquirer": "Nexstar Media Group",
     "target": "Tegna",
