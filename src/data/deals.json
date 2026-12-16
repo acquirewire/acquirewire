@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-16",
+    "acquirer": "Sysco Corporation",
+    "target": "Jetro Restaurant Depot",
+    "value": 21.6,
+    "sector": "Food Distribution",
+    "status": "closed",
+    "slug": "sysco-jetro-restaurant-depot-21-billion-closed"
+  },
+  {
+    "date": "2026-12-16",
     "acquirer": "Altria / Japan Tobacco",
     "target": "Imperial Brands",
     "value": null,
