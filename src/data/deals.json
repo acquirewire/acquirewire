@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-21",
+    "acquirer": "Capital One Financial Corporation",
+    "target": "Cars.com Inc.",
+    "value": 0.993,
+    "sector": "Automotive Marketplace",
+    "status": "agreed",
+    "slug": "capital-one-buys-carscom-993-million"
+  },
+  {
     "date": "2026-12-17",
     "acquirer": "Undisclosed",
     "target": "Imperial Brands",
