@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-23",
+    "acquirer": "Proofpoint",
+    "target": "Varonis Systems",
+    "value": 6.3,
+    "sector": "Cybersecurity",
+    "status": "agreed",
+    "slug": "varonis-shareholders-approve-6-billion-proofpoint-acquisition"
+  },
+  {
     "date": "2026-12-21",
     "acquirer": "Capital One Financial Corporation",
     "target": "Cars.com Inc.",
