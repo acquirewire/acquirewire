@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-24",
+    "acquirer": "Japan Tobacco International / Altria",
+    "target": "Imperial Brands",
+    "value": 38,
+    "sector": "Tobacco",
+    "status": "agreed",
+    "slug": "imperial-brands-30bn-takeover-jti-altria-agreed"
+  },
+  {
     "date": "2026-12-23",
     "acquirer": "Proofpoint",
     "target": "Varonis Systems",
