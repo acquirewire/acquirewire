@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-25",
+    "acquirer": "Altria Group / Japan Tobacco International",
+    "target": "Imperial Brands",
+    "value": null,
+    "sector": "Tobacco",
+    "status": "rumoured",
+    "slug": "imperial-brands-altria-japan-tobacco-takeover-bid"
+  },
+  {
     "date": "2026-12-24",
     "acquirer": "Japan Tobacco International / Altria",
     "target": "Imperial Brands",
