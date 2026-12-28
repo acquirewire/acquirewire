@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-28",
+    "acquirer": "UnitedHealth Group",
+    "target": "Surgery Partners",
+    "value": null,
+    "sector": "Healthcare",
+    "status": "rumoured",
+    "slug": "unitedhealth-unsolicited-bid-surgery-partners"
+  },
+  {
     "date": "2026-12-25",
     "acquirer": "Altria Group / Japan Tobacco International",
     "target": "Imperial Brands",
