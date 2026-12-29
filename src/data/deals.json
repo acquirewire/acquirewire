@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-29",
+    "acquirer": "Aon",
+    "target": "USI Insurance Services",
+    "value": 17,
+    "sector": "Insurance Brokerage",
+    "status": "closed",
+    "slug": "aon-completes-17-billion-usi-acquisition"
+  },
+  {
     "date": "2026-12-28",
     "acquirer": "UnitedHealth Group",
     "target": "Surgery Partners",
