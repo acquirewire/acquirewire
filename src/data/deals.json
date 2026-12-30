@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-30",
+    "acquirer": "Destination XL Group",
+    "target": "FullBeauty",
+    "value": null,
+    "sector": "Retail",
+    "status": "closed",
+    "slug": "destination-xl-fullbeauty-merger-rejected-terminated"
+  },
+  {
     "date": "2026-12-29",
     "acquirer": "Aon",
     "target": "USI Insurance Services",
