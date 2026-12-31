@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-31",
+    "acquirer": "Proofpoint",
+    "target": "Varonis Systems",
+    "value": null,
+    "sector": "Cybersecurity",
+    "status": "agreed",
+    "slug": "proofpoint-acquires-varonis-cybersecurity-deal"
+  },
+  {
     "date": "2026-12-30",
     "acquirer": "Destination XL Group",
     "target": "FullBeauty",
