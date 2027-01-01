@@ -1,5 +1,14 @@
 [
   {
+    "date": "2027-01-01",
+    "acquirer": "Proofpoint",
+    "target": "Varonis Systems",
+    "value": 6.3,
+    "sector": "Cybersecurity",
+    "status": "closed",
+    "slug": "proofpoint-acquires-varonis-6-billion-cybersecurity"
+  },
+  {
     "date": "2026-12-31",
     "acquirer": "Proofpoint",
     "target": "Varonis Systems",
